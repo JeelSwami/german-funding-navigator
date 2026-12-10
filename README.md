@@ -47,6 +47,10 @@ Then open http://localhost:4173. Or simply open `index.html` in a browser.
 - The eligibility logic is a hand-written decision tree that encodes the official programme rules, with every fact linked to its source document
 - Pages: the navigator (`index.html`), a blog (`blog.html`) and a legal note (`legal.html`), one stylesheet (`styles.css`)
 
+## Related project
+
+[funding-qa-de](https://github.com/JeelSwami/funding-qa-de) is a question-answering system over the DFG and ERC documents this site cites. It takes questions in German, answers with cited passages, and reports its retrieval accuracy on 50 test questions.
+
 ## Sources and credits
 
 All programme facts come from official public sources, credited in full on the site: the Deutsche Forschungsgemeinschaft (DFG), the European Research Council (ERC), the EU Funding and Tenders Portal, and EURAXESS Germany, among others. This is an independent educational project and is not affiliated with or endorsed by any of these organizations. Rules change, so always verify against the official pages before applying.
